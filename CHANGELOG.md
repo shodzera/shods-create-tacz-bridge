@@ -1,3 +1,22 @@
+## Shod's Create and TacZ Bridge (unreleased)
+
+### Fixed
+- The mod description in the Mods list now says 25 ammo types and four icon packs.
+
+## Shod's Create and TacZ Bridge 1.1 (Forge 1.20.1)
+
+**Heads-up:** the Forge 1.20.1 port was made with AI assistance. It was tested in game, but expect bugs; please report them on the issue tracker.
+
+### New
+- **Forge 1.20.1 version**, same content as 1.1 for NeoForge 1.21.1. Also runs on NeoForge 1.20.1 (47.1).
+
+### Differences from the 1.21.1 version
+- No in-game config screen: edit `config/shodscreatetacz-common.toml`.
+- No spent casings in Trial Chambers (they do not exist in 1.20.1).
+
+### Compatibility
+- Needs Create 6.0.6+ and the official TacZ for Forge 1.20.1, 1.2.0+.
+
 ## Shod's Create and TacZ Bridge 1.1
 
 ### New
