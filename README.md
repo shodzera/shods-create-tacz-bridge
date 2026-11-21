@@ -41,6 +41,10 @@ This is a hobby mod made in my free time. I read every report, but replies and f
 
 See [CHANGELOG.md](CHANGELOG.md).
 
+## Credits
+
+- The spent casing idea was inspired by **Shots Fired** by MelodicCougar7 and MarbledNull.
+
 ## License
 
 All Rights Reserved. You may play it, use it on servers and in CurseForge or Modrinth modpacks that download it from the official page, and make videos. Please don't re-upload, modify or sell it.
